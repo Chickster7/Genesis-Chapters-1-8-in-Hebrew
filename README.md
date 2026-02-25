@@ -1,1 +1,2 @@
 # Genesis-Chapters-1-8-in-Hebrew
+YOU MAY USE THIS JSON FOR COMMERCIAL USES.
